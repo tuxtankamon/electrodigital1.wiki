@@ -5,12 +5,12 @@ Esta sera la carpeta compartida de Dropbox con toda la informacion de la Asignat
 
 La Asignatura de Electronica Digital tiene 5 Unidades
 
-Unidad I:   Fundamentos de los circuitos Digitales Combinatorios
+**Unidad I:   Fundamentos de los circuitos Digitales Combinatorios**
 
-Unidad II:  Diseño de Circuitos Combinatorios
+**Unidad II:  Diseño de Circuitos Combinatorios**
 
-Unidad III: Diseños de Circuitos Combinatorios con Circuitos Integrados MSI
+**Unidad III: Diseños de Circuitos Combinatorios con Circuitos Integrados MSI**
 
-Unidad IV:  Fundamentos de las máquinas secuenciales
+**Unidad IV:  Fundamentos de las máquinas secuenciales**
 
-Unidad V:   Diseño de Máquinas Secuenciales
+**Unidad V:   Diseño de Máquinas Secuenciales**
